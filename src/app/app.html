@@ -1,10 +1,2 @@
-<label for="messageout">New Message</label>
-<input id="messageout" type="text" name="messageout" [ngModel]="messageout()" (ngModelChange)="messageout.set($event)"/>
-<button type="button" (click)="send()">Submit</button>
+<router-outlet></router-outlet>
 
-<h3>Messages</h3>
-<ul>
-  @for(message of messagesin(); track $index) {
-    <li>{{message}}</li>
-  } 
-</ul>
